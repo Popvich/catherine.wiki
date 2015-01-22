@@ -14,5 +14,26 @@ ls命令是列出目录内容(List Directory Contents)的意思。运行它就�
 
 `"ls -a"`命令会列出文件夹里的所有内容，包括以"."开头的隐藏文件。
 
+> **`root@tecmint:~# ls -a`**
+>  
+> **`.gnupg          .dbus           .goutputstream-PI5VVW       .mission-control`**
+
+> **`.adobe                  deja-dup                .grsync                 .mozilla     `**
+>           
+>**` .gstreamer-0.10         .mtpaint                .thumbnails             .gtk-bookmarks   `**
+
 注意：在Linux中，文件以“.”开头的就是隐藏文件，并且每个文件，文件夹，设备或者命令都是以文件对待。`ls -l` 命令输出：
 
+> 1. d (代表了是目录).
+
+> 2. rwxr-xr-x 是文件或者目录对所属用户，同一组用户和其它用户的权限。
+
+> 3. 上面例子中第一个ravisaive 代表了文件文件属于用户ravisaive
+
+> 4. 上面例子中的第二个ravisaive代表了文件文件属于用户组ravisaive
+
+> 5. 4096 代表了文件大小为4096字节.
+
+> 6. May 8 01:06 代表了文件最后一次修改的日期和时间.
+
+> 7. 最后面的就是文件/文件夹的名字
