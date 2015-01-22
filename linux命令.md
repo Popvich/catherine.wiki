@@ -5,8 +5,12 @@ ls命令是列出目录内容(List Directory Contents)的意思。运行它就�
 _root@tecmint:~# ls_
 
 _Android-Games                     Music_
+ 
 _Pictures                          Public_
+ 
 _Desktop                           Tecmint.com_
+ 
 _Documents                         TecMint-Sync_
+ 
 _Downloads                         Templates_
 
